@@ -20,11 +20,11 @@
 
 I hold a Bachelor's degree in Software Engineering from PUCPR, with hands-on experience in Artificial Intelligence, process automation, and fullstack web development. I focus on bridging responsive, modern Front-end interfaces with scalable, data-driven Back-end architectures.
 
-- 🎓 **Education:** B.Sc. in Software Engineering — PUCPR (Graduated 2026).
-- 🚀 **Core Stack:** Fullstack development with **JavaScript, TypeScript, React.js, and Node.js**, plus a strong interest in **Java and Go**.
-- 🛠️ **Engineering Practices:** Clean Code, system modeling, and Agile methodologies.
-- 🌐 **Languages:** Portuguese (Native) | English (Full Professional Proficiency).
-- 📍 **Location:** Curitiba, PR — Brazil (Open to remote opportunities worldwide).
+🎓 **Education:** B.Sc. in Software Engineering — PUCPR (Graduated 2026).
+🚀 **Core Stack:** Fullstack development with **JavaScript, TypeScript, React.js, and Node.js**, plus a strong interest in **Java and Go**.
+🛠️ **Engineering Practices:** Clean Code, system modeling, and Agile methodologies.
+🌐 **Languages:** Portuguese (Native) | English (Full Professional Proficiency).
+📍 **Location:** Curitiba, PR — Brazil (Open to remote opportunities worldwide).
 
 ---
 
