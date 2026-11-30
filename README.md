@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,24&height=230&section=header&text=Cau%C3%AA%20Souza&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Fullstack%20Developer%20%7C%20AI%20%26%20Process%20Automation&descSize=18&descAlignY=60" alt="Cauê Souza" width="100%" />
+
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=4DE2B0&center=true&vCenter=true&width=720&height=50&lines=%F0%9F%91%8B+Hi%2C+I'm+Cau%C3%AA+Souza;Fullstack+%7C+React+%2B+Node.js+%2B+TypeScript;Bridging+modern+Front-end+with+scalable+Back-end;AI+%26+Process+Automation+enthusiast;Open+to+remote+opportunities+worldwide" alt="Typing animation" />
