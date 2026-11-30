@@ -47,7 +47,7 @@ I hold a Bachelor's degree in Software Engineering from PUCPR, with hands-on exp
 <img src="https://skillicons.dev/icons?i=nodejs,nestjs,spring,prisma&perline=12" alt="icons" />
 
 **Databases**<br/>
-<img src="https://skillicons.dev/icons?i=mysql,mariadb,postgres,mongodb,supabase&perline=12" alt="icons" />
+<img src="https://skillicons.dev/icons?i=mysql,mariadb,postgres,mongodb,supabase&perline=10" alt="icons" />
 
 **Cloud, DevOps & Tools**<br/>
 <img src="https://skillicons.dev/icons?i=aws,azure,docker,circleci,github,git,vercel&perline=12" alt="icons" /><br/>
